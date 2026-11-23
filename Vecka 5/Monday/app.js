@@ -19,7 +19,7 @@ const divide = (a,b) => {
     if (typeof a!=='number' || typeof b !== 'number') {
         throw new TypeError("Both arguments must be numbers!")
     }
-    else if (b === 0) {
+    if (b === 0) {
         throw new TypeError("Cannot divide by zero!")
     }
     else {
