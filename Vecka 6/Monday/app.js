@@ -34,3 +34,5 @@ setTimeout(() => {
 setTimeout(() => {
   console.log("3. Pizzan är klar!");
 }, 1000);
+
+
