@@ -7,6 +7,7 @@ const findFirstUnique = (numbers) => {
       return number;
     }
   }
+  return null
 };
 
 // Exercise 4
