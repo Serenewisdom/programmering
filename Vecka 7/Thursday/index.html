@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="sv">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Enkelt Användarregister (Flexbox)</title>
+		<!-- Google Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<!-- Enkel Navbar / Header -->
+			<header>
+				<h1>Användarregister</h1>
+				<input type="text" id="searchInput" class="search-input" placeholder="Sök användare på namn..." />
+			</header>
+
+			<!-- Laddningsmeddelande -->
+			<div id="statusMsg" class="status-msg">Hämtar användare...</div>
+
+			<!-- Lista där användarkorten hamnar via Flexbox -->
+			<div id="userList" class="user-list"></div>
+		</div>
+
+		<script src="app.js"></script>
+	</body>
+</html>
